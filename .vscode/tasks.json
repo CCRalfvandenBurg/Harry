@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build",
+			"type": "process",
+			"command": "dotnet",
+			"args": ["build", "${workspaceFolder}/MoveoArm.sln", "-v", "minimal"],
+			"problemMatcher": "$msCompile"
+		},
+		{
+			"label": "test",
+			"type": "process",
+			"command": "dotnet",
+			"args": ["test", "${workspaceFolder}/MoveoArm.sln", "-v", "minimal"],
+			"problemMatcher": "$msCompile"
+		}
+	]
+}

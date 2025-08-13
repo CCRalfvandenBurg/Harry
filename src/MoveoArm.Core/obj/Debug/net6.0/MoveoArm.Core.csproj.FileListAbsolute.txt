@@ -1,0 +1,11 @@
+D:\projects\Thuis\Harry\src\MoveoArm.Core\bin\Debug\net6.0\MoveoArm.Core.deps.json
+D:\projects\Thuis\Harry\src\MoveoArm.Core\bin\Debug\net6.0\MoveoArm.Core.dll
+D:\projects\Thuis\Harry\src\MoveoArm.Core\bin\Debug\net6.0\MoveoArm.Core.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\MoveoArm.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\MoveoArm.Core.AssemblyInfoInputs.cache
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\MoveoArm.Core.AssemblyInfo.cs
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\MoveoArm.Core.csproj.CoreCompileInputs.cache
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\MoveoArm.Core.dll
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\refint\MoveoArm.Core.dll
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\MoveoArm.Core.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.Core\obj\Debug\net6.0\ref\MoveoArm.Core.dll

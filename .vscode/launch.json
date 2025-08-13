@@ -1,0 +1,27 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": ".NET Launch MoveoArm",
+			"type": "coreclr",
+			"request": "launch",
+			"program": "${workspaceFolder}/src/MoveoArm/bin/Debug/net6.0/MoveoArm.dll",
+			"cwd": "${workspaceFolder}/src/MoveoArm",
+			"preLaunchTask": "build",
+			"env": {
+				"RS485_RTS_ENABLE": "0"
+			}
+		},
+		{
+			"name": ".NET Launch BasicMovement",
+			"type": "coreclr",
+			"request": "launch",
+			"program": "${workspaceFolder}/examples/BasicMovement/bin/Debug/net6.0/BasicMovement.dll",
+			"cwd": "${workspaceFolder}/examples/BasicMovement",
+			"preLaunchTask": "build",
+			"env": {
+				"RS485_RTS_ENABLE": "0"
+			}
+		}
+	]
+}

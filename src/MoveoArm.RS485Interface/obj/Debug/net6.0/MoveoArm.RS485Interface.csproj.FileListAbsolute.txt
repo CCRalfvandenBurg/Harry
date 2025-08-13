@@ -1,0 +1,15 @@
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.RS485Interface.csproj.AssemblyReference.cache
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.RS485Interface.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.RS485Interface.AssemblyInfoInputs.cache
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.RS485Interface.AssemblyInfo.cs
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.RS485Interface.csproj.CoreCompileInputs.cache
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\bin\Debug\net6.0\MoveoArm.RS485Interface.deps.json
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\bin\Debug\net6.0\MoveoArm.RS485Interface.dll
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\bin\Debug\net6.0\MoveoArm.RS485Interface.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\bin\Debug\net6.0\MoveoArm.Core.dll
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\bin\Debug\net6.0\MoveoArm.Core.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.BCA65588.Up2Date
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.RS485Interface.dll
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\refint\MoveoArm.RS485Interface.dll
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\MoveoArm.RS485Interface.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.RS485Interface\obj\Debug\net6.0\ref\MoveoArm.RS485Interface.dll

@@ -1,0 +1,5 @@
+D:\projects\Thuis\Harry\src\MoveoArm\obj\Debug\net6.0\MoveoArm.csproj.AssemblyReference.cache
+D:\projects\Thuis\Harry\src\MoveoArm\obj\Debug\net6.0\MoveoArm.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Thuis\Harry\src\MoveoArm\obj\Debug\net6.0\MoveoArm.AssemblyInfoInputs.cache
+D:\projects\Thuis\Harry\src\MoveoArm\obj\Debug\net6.0\MoveoArm.AssemblyInfo.cs
+D:\projects\Thuis\Harry\src\MoveoArm\obj\Debug\net6.0\MoveoArm.csproj.CoreCompileInputs.cache

@@ -1,0 +1,17 @@
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\bin\Debug\net6.0\MoveoArm.MotorController.deps.json
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\bin\Debug\net6.0\MoveoArm.MotorController.dll
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\bin\Debug\net6.0\MoveoArm.MotorController.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\bin\Debug\net6.0\MoveoArm.Core.dll
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\bin\Debug\net6.0\MoveoArm.RS485Interface.dll
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\bin\Debug\net6.0\MoveoArm.Core.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\bin\Debug\net6.0\MoveoArm.RS485Interface.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.MotorController.csproj.AssemblyReference.cache
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.MotorController.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.MotorController.AssemblyInfoInputs.cache
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.MotorController.AssemblyInfo.cs
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.MotorController.csproj.CoreCompileInputs.cache
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.C28FA2FE.Up2Date
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.MotorController.dll
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\refint\MoveoArm.MotorController.dll
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\MoveoArm.MotorController.pdb
+D:\projects\Thuis\Harry\src\MoveoArm.MotorController\obj\Debug\net6.0\ref\MoveoArm.MotorController.dll

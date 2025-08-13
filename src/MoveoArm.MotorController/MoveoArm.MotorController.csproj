@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MoveoArm.Core\MoveoArm.Core.csproj" />
+    <ProjectReference Include="..\MoveoArm.RS485Interface\MoveoArm.RS485Interface.csproj" />
+  </ItemGroup>
+</Project>
